@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Apresentação Interativa - Asfaltos Modificados por Polímeros</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="grain"></div>
+  <aside class="sideNav" id="sideNav">
+    <div class="brand"><span class="dot"></span><b>AMP</b><small>UENF | Materiais I</small></div>
+    <button data-go="0">Capa</button>
+    <button data-go="1">Problema</button>
+    <button data-go="4">Metodologia</button>
+    <button data-go="6">Artigos</button>
+    <button data-go="12">Comparações</button>
+    <button data-go="17">Dados</button>
+    <button data-go="18">Aplicação</button>
+    <button data-go="20">Conclusão</button>
+  </aside>
+
+  <main id="deck" class="deck">
+    <section class="slide active cover" data-title="Capa">
+      <div class="orb orb1"></div><div class="orb orb2"></div>
+      <p class="kicker">UENF - CCT/LECIV | Materiais de Construção I</p>
+      <h1>Asfaltos modificados por polímeros em vias urbanas</h1>
+      <p class="subtitle">Relatório + apresentação transformados em experiência científica interativa, com dados extraídos, tabelas, gráficos e comparações animadas.</p>
+      <div class="authors">Adrielle Oliveira • Michael Casanova • Raquel Carvalho</div>
+      <button class="primary" data-next>Iniciar apresentação</button>
+    </section>
+
+    <section class="slide" data-title="Problema urbano">
+      <p class="kicker">Contexto</p>
+      <h2>Por que o pavimento urbano falha mais cedo?</h2>
+      <div class="problemGrid">
+        <article><b>Tráfego canalizado</b><span>Ônibus, faixas exclusivas e cargas repetidas concentram tensões.</span></article>
+        <article><b>Frenagem e aceleração</b><span>Interseções e paradas aumentam cisalhamento e deformações.</span></article>
+        <article><b>Temperatura</b><span>Calor fluidifica o ligante; frio aumenta fragilidade.</span></article>
+        <article><b>Patologias</b><span>Trilhas de roda, fadiga, trincas e manutenção recorrente.</span></article>
+      </div>
+      <p class="note">O relatório aponta que esses fatores aceleram desgaste estrutural e justificam ligantes de maior desempenho.</p>
+    </section>
+
+    <section class="slide split" data-title="Solução AMP">
+      <div>
+        <p class="kicker">Solução técnica</p>
+        <h2>O que a modificação polimérica busca melhorar?</h2>
+        <ul class="bigList">
+          <li>Ampliar a faixa de temperatura operacional do ligante.</li>
+          <li>Aumentar flexibilidade, coesão interna e adesividade.</li>
+          <li>Reduzir manutenção corretiva e impactos no trânsito.</li>
+          <li>Reaproveitar resíduos plásticos e borracha de pneus.</li>
+        </ul>
+      </div>
+      <div class="comparisonBox">
+        <div><b>CAP convencional</b><span>Mais suscetível a temperatura e fadiga</span></div>
+        <div class="arrow">→</div>
+        <div><b>AMP</b><span>Maior durabilidade, elasticidade e resistência</span></div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Polímeros">
+      <p class="kicker">Materiais</p>
+      <h2>Famílias de polímeros estudadas</h2>
+      <div class="polyGrid">
+        <button data-poly="sbs"><b>Elastômeros</b><span>SBS, SBR, SIS, SEBS</span></button>
+        <button data-poly="eva"><b>Plastômeros</b><span>EVA, EBA, PEAD, PEBD</span></button>
+        <button data-poly="rubber"><b>Borrachas</b><span>Pneus, crumb rubber</span></button>
+        <button data-poly="bio"><b>Bioasfalto</b><span>Bio-óleo + resíduos</span></button>
+      </div>
+      <div id="polyDetail" class="detailCard">Clique em uma família para ver aplicação, vantagens e limitações.</div>
+    </section>
+
+    <section class="slide" data-title="Metodologia">
+      <p class="kicker">Como o relatório foi construído</p>
+      <h2>Metodologia convertida em fluxograma</h2>
+      <div class="flow">
+        <div>Pesquisa bibliográfica<br><small>qualitativa, exploratória e descritiva</small></div>
+        <div>Fontes<br><small>Google Sala, Google Acadêmico e Mendeley</small></div>
+        <div>Critérios<br><small>relevância, últimos anos e relação com Tema 5</small></div>
+        <div>Análise crítica<br><small>objetivo, método, materiais, resultados e limitações</small></div>
+        <div>Comparação<br><small>convergências, diferenças e lacunas</small></div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Reciclagem">
+      <p class="kicker">Sustentabilidade</p>
+      <h2>Classificação dos resíduos poliméricos</h2>
+      <div class="timeline vertical">
+        <div><b>Primária</b><span>reutilização de resíduos industriais limpos; exemplo associado: EVA.</span></div>
+        <div><b>Secundária / mecânica</b><span>separação, moagem, lavagem e reprocessamento; exemplo: PEAD.</span></div>
+        <div><b>Terciária</b><span>conversão química dos polímeros em moléculas menores.</span></div>
+        <div><b>Quaternária</b><span>recuperação energética por incineração controlada.</span></div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Artigos analisados">
+      <p class="kicker">Base científica</p>
+      <h2>5 trabalhos analisados no relatório</h2>
+      <div class="articleDeck" id="articleDeck"></div>
+      <p class="hint">Clique em qualquer artigo para abrir a ficha completa.</p>
+    </section>
+
+    <section class="slide articleFocus" data-title="Yang 2024">
+      <p class="kicker">Artigo 1 | Revisão</p>
+      <h2>Yang et al. (2024): mecanismos e propriedades</h2>
+      <div class="focusGrid">
+        <article><b>Contribuição</b><span>Base teórica sobre PMB, compatibilidade polímero-betume, propriedades mecânicas e tipos de polímeros.</span></article>
+        <article><b>Resultado-chave</b><span>Elastômeros aumentam resposta elástica; plastômeros auxiliam contra deformação permanente.</span></article>
+        <article><b>Limitação</b><span>Não possui ensaio próprio e aponta desafios de custo, envelhecimento e estabilidade.</span></article>
+      </div>
+    </section>
+
+    <section class="slide articleFocus" data-title="Emmanuel 2019">
+      <p class="kicker">Artigo 2 | Conceitual</p>
+      <h2>Emmanuel (2019): bioasfalto e emissões</h2>
+      <div class="focusGrid">
+        <article><b>Foco</b><span>Bio-óleo, resíduos poliméricos e redução do uso de betume virgem.</span></article>
+        <article><b>Resultado-chave</b><span>Potencial de reduzir impactos ambientais e temperaturas de mistura/compactação.</span></article>
+        <article><b>Limitação</b><span>Carece de validação experimental própria e dosagens ótimas.</span></article>
+      </div>
+    </section>
+
+    <section class="slide articleFocus" data-title="Miranda 2014">
+      <p class="kicker">Artigo 3 | Experimental</p>
+      <h2>Miranda (2014): EVA e PEAD reciclados</h2>
+      <div class="focusGrid wideCards">
+        <article><b>Ensaios</b><span>Penetração, amolecimento, resiliência, viscosidade, estabilidade, reologia, MSCR, microscopia, Marshall, fadiga e deformação.</span></article>
+        <article><b>Resultado-chave</b><span>EVA teve melhor recuperação elástica e desempenho superior ao convencional; PEAD foi forte em altas temperaturas.</span></article>
+        <article><b>Leitura crítica</b><span>É a base mais forte para resultados, mas ainda é laboratorial e sem validação em campo.</span></article>
+      </div>
+    </section>
+
+    <section class="slide articleFocus" data-title="Shahbazi 2025">
+      <p class="kicker">Artigo 4 | Revisão recente</p>
+      <h2>Shahbazi et al. (2025): durabilidade ambiental</h2>
+      <div class="focusGrid">
+        <article><b>Foco</b><span>Borracha e plásticos reciclados frente a umidade, UV, oxidação e temperaturas extremas.</span></article>
+        <article><b>Resultado-chave</b><span>Borracha moída resiste bem ao envelhecimento; CR/PE pode combinar estabilidade térmica e flexibilidade.</span></article>
+        <article><b>Limitação</b><span>Desempenho varia conforme tipo de polímero, dosagem, polaridade, fusão e método de mistura.</span></article>
+      </div>
+    </section>
+
+    <section class="slide articleFocus" data-title="Rodrigues 2021">
+      <p class="kicker">Artigo 5 | Aplicação brasileira</p>
+      <h2>Rodrigues et al. (2021): asfalto-borracha no Brasil</h2>
+      <div class="focusGrid">
+        <article><b>Resultado-chave</b><span>Maior durabilidade, flexibilidade, resistência ao envelhecimento e menor necessidade de manutenção.</span></article>
+        <article><b>Dado numérico</b><span>Custo inicial cerca de 13% a 15% superior, com potencial economia no ciclo de vida.</span></article>
+        <article><b>Simulador</b><span>Asfalto-borracha: 1 trinca após 123.356 ciclos; convencional: totalmente trincado após 90.303 ciclos.</span></article>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Panorama">
+      <p class="kicker">Panorama geral</p>
+      <h2>Quem contribui mais em cada dimensão?</h2>
+      <div class="contribGrid">
+        <div><span>Base teórica</span><b>Yang et al. (2024)</b></div>
+        <div><span>Sustentabilidade</span><b>Emmanuel (2019)</b></div>
+        <div><span>Evidência experimental</span><b>Miranda (2014)</b></div>
+        <div><span>Durabilidade ambiental</span><b>Shahbazi et al. (2025)</b></div>
+        <div><span>Aplicação no Brasil</span><b>Rodrigues et al. (2021)</b></div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Heatmap">
+      <p class="kicker">Comparação qualitativa</p>
+      <h2>Heatmap interativo dos trabalhos</h2>
+      <div id="heatmap" class="heatmap"></div>
+      <p id="heatInfo" class="note">Passe o mouse em uma célula para interpretar a nota.</p>
+    </section>
+
+    <section class="slide charts" data-title="Gráficos">
+      <p class="kicker">Dados do relatório</p>
+      <h2>Ranking e radar comparativo</h2>
+      <div class="chartGrid">
+        <canvas id="barChart" width="520" height="330"></canvas>
+        <canvas id="radarChart" width="520" height="330"></canvas>
+      </div>
+    </section>
+
+    <section class="slide charts" data-title="Custo e ciclos">
+      <p class="kicker">Desempenho aplicado</p>
+      <h2>Custos e vida útil: leitura visual</h2>
+      <div class="chartGrid">
+        <canvas id="cycleChart" width="520" height="330"></canvas>
+        <div class="statBox">
+          <b>+36,6%</b>
+          <span>Mais ciclos até dano inicial no exemplo citado: 123.356 ciclos no asfalto-borracha contra 90.303 no convencional.</span>
+          <b>13% a 15%</b>
+          <span>Custo inicial maior, mas com possibilidade de economia pela redução das manutenções.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Comparador">
+      <p class="kicker">Ferramenta interativa</p>
+      <h2>Comparador de soluções</h2>
+      <div class="selectorRow" id="compareButtons"></div>
+      <div class="comparePanel" id="comparePanel"></div>
+    </section>
+
+    <section class="slide" data-title="Tabela completa">
+      <p class="kicker">Dados extraídos do relatório</p>
+      <h2>Tabela de leitura crítica resumida</h2>
+      <div class="tableWrap"><table id="summaryTable"></table></div>
+      <p class="hint">A tabela original completa aparece no PDF nas páginas 6 e 7; aqui ela foi reorganizada para leitura durante apresentação.</p>
+    </section>
+
+    <section class="slide" data-title="Aplicação urbana">
+      <p class="kicker">Aplicação prática</p>
+      <h2>Onde o AMP faz mais sentido em vias urbanas?</h2>
+      <div class="problemGrid">
+        <article><b>Corredores de ônibus</b><span>Tráfego pesado e repetitivo exige maior resistência à deformação permanente.</span></article>
+        <article><b>Avenidas de alto fluxo</b><span>Frenagem, aceleração e carga constante favorecem fadiga e trilhas de roda.</span></article>
+        <article><b>Regiões quentes</b><span>PEAD, borracha e sistemas híbridos podem melhorar estabilidade em altas temperaturas.</span></article>
+        <article><b>Obras sustentáveis</b><span>Uso de pneus, EVA, PEAD e plásticos reciclados reduz descarte inadequado de resíduos.</span></article>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Síntese crítica">
+      <p class="kicker">Discussão</p>
+      <h2>O que os estudos convergem em afirmar?</h2>
+      <div class="checkGrid">
+        <div>✅ Melhor resistência à deformação permanente</div>
+        <div>✅ Melhor comportamento frente ao envelhecimento</div>
+        <div>✅ Maior durabilidade e potencial menor manutenção</div>
+        <div>✅ Reaproveitamento de pneus e resíduos plásticos</div>
+        <div>⚠ Custo inicial maior</div>
+        <div>⚠ Necessidade de controle tecnológico</div>
+        <div>⚠ Falta de validação de longo prazo em campo</div>
+        <div>⚠ Risco de instabilidade e separação de fases</div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Conclusão">
+      <p class="kicker">Conclusão final</p>
+      <h2>Vale a pena usar AMP em vias urbanas?</h2>
+      <p class="conclusion">Sim, desde que a escolha do polímero considere tráfego, clima, custo, disponibilidade de resíduos, compatibilidade, controle tecnológico e desempenho de longo prazo. O AMP é tecnicamente promissor e ambientalmente relevante, mas não é uma solução única para todos os contextos.</p>
+      <div class="finalCards">
+        <div><b>Melhor base técnica</b><span>Miranda (2014)</span></div>
+        <div><b>Melhor base teórica</b><span>Yang (2024) + Shahbazi (2025)</span></div>
+        <div><b>Melhor aplicação nacional</b><span>Rodrigues (2021)</span></div>
+      </div>
+    </section>
+
+    <section class="slide refs" data-title="Referências">
+      <p class="kicker">Referências</p>
+      <h2>Bibliografia utilizada</h2>
+      <p>SHAHBAZI et al. (2025). Rubber and plastic waste-modified asphalt binders and mixtures.</p>
+      <p>YANG et al. (2024). A review of polymer-modified asphalt binder.</p>
+      <p>RODRIGUES; PAES; SILVA (2021). Análise do asfalto borracha na pavimentação no Brasil.</p>
+      <p>EMMANUEL (2019). Polymer-Modified Bio-Asphalt.</p>
+      <p>MIRANDA (2014). Estudo da modificação de betumes com polímeros reciclados.</p>
+    </section>
+
+    <section class="slide cover" data-title="Perguntas">
+      <div class="orb orb1"></div><div class="orb orb2"></div>
+      <h1>Obrigado!</h1>
+      <p class="subtitle">Estamos abertos para perguntas.</p>
+      <button class="primary" data-go="0">Voltar ao início</button>
+    </section>
+  </main>
+
+  <div class="controls">
+    <button id="prevBtn">←</button>
+    <span id="counter">1 / 23</span>
+    <button id="nextBtn">→</button>
+    <button id="fullscreenBtn">Tela cheia</button>
+  </div>
+  <div class="progress"><span id="progressBar"></span></div>
+
+  <dialog id="articleModal"><button class="close" id="closeModal">×</button><div id="modalContent"></div></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
